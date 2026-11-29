@@ -310,3 +310,9 @@ A: Reinforcement Learning from Human Feedback (RLHF) is a key AI concept. More d
 
 A: Diffusion Models is a key AI concept. More details coming soon.
 
+## 2026-11-29 — Interview Questions: Tool-using AI (Function Calling)
+
+**Q: What is Tool-using AI (Function Calling)?**
+
+A: Tool-using AI (Function Calling) is a key AI concept. More details coming soon.
+

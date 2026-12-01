@@ -236,3 +236,7 @@ Daily AI facts and discoveries — automatically updated.
 
 - **AI is advancing**: New breakthroughs in Fine-tuning vs In-context Learning happen regularly.
 
+## 2026-12-01 — Facts about Fine-tuning vs In-context Learning
+
+- **AI is advancing**: New breakthroughs in Fine-tuning vs In-context Learning happen regularly.
+

@@ -240,3 +240,7 @@ Daily AI facts and discoveries — automatically updated.
 
 - **AI is advancing**: New breakthroughs in Fine-tuning vs In-context Learning happen regularly.
 
+## 2026-12-05 — Facts about Model Context Windows
+
+- **AI is advancing**: New breakthroughs in Model Context Windows happen regularly.
+

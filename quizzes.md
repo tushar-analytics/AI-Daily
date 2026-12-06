@@ -94,3 +94,9 @@ A) Option A  B) Option B  C) Option C  D) Option D
 A) Option A  B) Option B  C) Option C  D) Option D
 **Answer: A**
 
+## 2026-12-06 — Quiz: AI Hallucinations and Mitigation
+
+**Q1: What is AI Hallucinations and Mitigation?**
+A) Option A  B) Option B  C) Option C  D) Option D
+**Answer: A**
+

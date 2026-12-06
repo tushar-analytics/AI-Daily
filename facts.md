@@ -244,3 +244,7 @@ Daily AI facts and discoveries — automatically updated.
 
 - **AI is advancing**: New breakthroughs in Model Context Windows happen regularly.
 
+## 2026-12-06 — Facts about AI Agents and Agentic Workflows
+
+- **AI is advancing**: New breakthroughs in AI Agents and Agentic Workflows happen regularly.
+

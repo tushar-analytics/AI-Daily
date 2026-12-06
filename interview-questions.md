@@ -328,3 +328,9 @@ A: AI Memory Systems is a key AI concept. More details coming soon.
 
 A: Transformer Architecture is a key AI concept. More details coming soon.
 
+## 2026-12-06 — Interview Questions: Retrieval-Augmented Generation (RAG)
+
+**Q: What is Retrieval-Augmented Generation (RAG)?**
+
+A: Retrieval-Augmented Generation (RAG) is a key AI concept. More details coming soon.
+

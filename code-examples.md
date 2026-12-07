@@ -340,3 +340,10 @@ print('Hello, AI Hallucinations and Mitigation!')
 print('Hello, AI Ethics and Bias!')
 ```
 
+## 2026-12-07 — Python Examples: Model Context Windows
+
+```python
+# Example for Model Context Windows
+print('Hello, Model Context Windows!')
+```
+

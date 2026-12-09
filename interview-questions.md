@@ -334,3 +334,9 @@ A: Transformer Architecture is a key AI concept. More details coming soon.
 
 A: Retrieval-Augmented Generation (RAG) is a key AI concept. More details coming soon.
 
+## 2026-12-09 — Interview Questions: Low-Rank Adaptation (LoRA)
+
+**Q: What is Low-Rank Adaptation (LoRA)?**
+
+A: Low-Rank Adaptation (LoRA) is a key AI concept. More details coming soon.
+

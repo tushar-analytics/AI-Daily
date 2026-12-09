@@ -347,3 +347,10 @@ print('Hello, AI Ethics and Bias!')
 print('Hello, Model Context Windows!')
 ```
 
+## 2026-12-09 — Python Examples: Constitutional AI and RLHF
+
+```python
+# Example for Constitutional AI and RLHF
+print('Hello, Constitutional AI and RLHF!')
+```
+

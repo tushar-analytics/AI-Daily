@@ -89,3 +89,8 @@ Quick-reference summaries for key AI concepts — automatically updated daily.
 
 **What it is:** A key AI concept.
 
+<!-- 2026-12-09 -->
+## AI Ethics and Bias
+
+**What it is:** A key AI concept.
+

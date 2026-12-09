@@ -1,6 +1,6 @@
 ---
 title: "AI in Healthcare"
-date: 2026-11-21
+date: 2026-12-09
 tags: [ai, learning]
 ---
 

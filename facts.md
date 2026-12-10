@@ -252,3 +252,7 @@ Daily AI facts and discoveries — automatically updated.
 
 - **AI is advancing**: New breakthroughs in AI Hallucinations and Mitigation happen regularly.
 
+## 2026-12-10 — Facts about AI Safety and Alignment
+
+- **AI is advancing**: New breakthroughs in AI Safety and Alignment happen regularly.
+

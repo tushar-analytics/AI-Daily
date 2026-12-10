@@ -100,3 +100,9 @@ A) Option A  B) Option B  C) Option C  D) Option D
 A) Option A  B) Option B  C) Option C  D) Option D
 **Answer: A**
 
+## 2026-12-10 — Quiz: Large Language Models (LLMs)
+
+**Q1: What is Large Language Models (LLMs)?**
+A) Option A  B) Option B  C) Option C  D) Option D
+**Answer: A**
+

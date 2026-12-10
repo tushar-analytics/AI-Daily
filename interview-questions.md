@@ -340,3 +340,9 @@ A: Retrieval-Augmented Generation (RAG) is a key AI concept. More details coming
 
 A: Low-Rank Adaptation (LoRA) is a key AI concept. More details coming soon.
 
+## 2026-12-10 — Interview Questions: Vector Databases and Embeddings
+
+**Q: What is Vector Databases and Embeddings?**
+
+A: Vector Databases and Embeddings is a key AI concept. More details coming soon.
+

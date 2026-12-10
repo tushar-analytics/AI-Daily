@@ -356,3 +356,11 @@ graph TD
     B --> C[Application]
 ```
 
+## 2026-12-10 — Diagram: AI for Code Generation
+
+```mermaid
+graph TD
+    A[AI for Code Generation] --> B[Core Concept]
+    B --> C[Application]
+```
+

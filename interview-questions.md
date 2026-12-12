@@ -346,3 +346,9 @@ A: Low-Rank Adaptation (LoRA) is a key AI concept. More details coming soon.
 
 A: Vector Databases and Embeddings is a key AI concept. More details coming soon.
 
+## 2026-12-12 — Interview Questions: AI Hallucinations and Mitigation
+
+**Q: What is AI Hallucinations and Mitigation?**
+
+A: AI Hallucinations and Mitigation is a key AI concept. More details coming soon.
+

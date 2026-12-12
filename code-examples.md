@@ -368,3 +368,10 @@ print('Hello, Multimodal AI Models!')
 print('Hello, AI Safety and Alignment!')
 ```
 
+## 2026-12-12 — Python Examples: Mixture of Experts (MoE)
+
+```python
+# Example for Mixture of Experts (MoE)
+print('Hello, Mixture of Experts (MoE)!')
+```
+

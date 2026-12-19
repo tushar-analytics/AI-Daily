@@ -372,3 +372,11 @@ graph TD
     B --> C[Application]
 ```
 
+## 2026-12-19 — Diagram: Diffusion Models
+
+```mermaid
+graph TD
+    A[Diffusion Models] --> B[Core Concept]
+    B --> C[Application]
+```
+

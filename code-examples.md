@@ -375,3 +375,10 @@ print('Hello, AI Safety and Alignment!')
 print('Hello, Mixture of Experts (MoE)!')
 ```
 
+## 2026-12-19 — Python Examples: Retrieval-Augmented Generation (RAG)
+
+```python
+# Example for Retrieval-Augmented Generation (RAG)
+print('Hello, Retrieval-Augmented Generation (RAG)!')
+```
+

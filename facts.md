@@ -260,3 +260,7 @@ Daily AI facts and discoveries — automatically updated.
 
 - **AI is advancing**: New breakthroughs in AI Agents and Agentic Workflows happen regularly.
 
+## 2026-12-20 — Facts about Mixture of Experts (MoE)
+
+- **AI is advancing**: New breakthroughs in Mixture of Experts (MoE) happen regularly.
+

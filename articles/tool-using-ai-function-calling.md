@@ -8,3 +8,8 @@ tags: [ai, learning]
 
 *Article coming soon.*
 
+
+## Additional Notes
+
+More content about Tool Using Ai Function Calling coming soon.
+

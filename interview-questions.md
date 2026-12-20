@@ -364,3 +364,9 @@ A: AI Benchmarks and Evaluation is a key AI concept. More details coming soon.
 
 A: AI Memory Systems is a key AI concept. More details coming soon.
 
+## 2026-12-20 — Interview Questions: Chain-of-Thought Reasoning
+
+**Q: What is Chain-of-Thought Reasoning?**
+
+A: Chain-of-Thought Reasoning is a key AI concept. More details coming soon.
+

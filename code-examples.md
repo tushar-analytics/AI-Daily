@@ -389,3 +389,10 @@ print('Hello, Retrieval-Augmented Generation (RAG)!')
 print('Hello, Retrieval-Augmented Generation (RAG)!')
 ```
 
+## 2026-12-22 — Python Examples: Federated Learning
+
+```python
+# Example for Federated Learning
+print('Hello, Federated Learning!')
+```
+

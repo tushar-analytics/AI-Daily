@@ -396,3 +396,10 @@ print('Hello, Retrieval-Augmented Generation (RAG)!')
 print('Hello, Federated Learning!')
 ```
 
+## 2026-12-25 — Python Examples: Model Context Windows
+
+```python
+# Example for Model Context Windows
+print('Hello, Model Context Windows!')
+```
+

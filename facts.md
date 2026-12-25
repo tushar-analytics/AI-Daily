@@ -268,3 +268,7 @@ Daily AI facts and discoveries — automatically updated.
 
 - **AI is advancing**: New breakthroughs in AI Benchmarks and Evaluation happen regularly.
 
+## 2026-12-25 — Facts about Mixture of Experts (MoE)
+
+- **AI is advancing**: New breakthroughs in Mixture of Experts (MoE) happen regularly.
+

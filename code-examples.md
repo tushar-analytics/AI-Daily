@@ -403,3 +403,10 @@ print('Hello, Federated Learning!')
 print('Hello, Model Context Windows!')
 ```
 
+## 2026-12-26 — Python Examples: Fine-tuning vs In-context Learning
+
+```python
+# Example for Fine-tuning vs In-context Learning
+print('Hello, Fine-tuning vs In-context Learning!')
+```
+

@@ -112,3 +112,9 @@ A) Option A  B) Option B  C) Option C  D) Option D
 A) Option A  B) Option B  C) Option C  D) Option D
 **Answer: A**
 
+## 2026-12-26 — Quiz: Zero-shot and Few-shot Learning
+
+**Q1: What is Zero-shot and Few-shot Learning?**
+A) Option A  B) Option B  C) Option C  D) Option D
+**Answer: A**
+

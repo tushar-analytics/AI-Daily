@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Graphs for AI"
-date: 2026-11-07
+date: 2026-12-26
 tags: [ai, learning]
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Constitutional AI and RLHF"
-date: 2026-12-19
+date: 2026-12-27
 tags: [ai, learning]
 ---
 

@@ -3,8 +3,8 @@
 > **Automatically updated every day** with AI articles, facts, interview questions, code examples, and more.
 > Powered by Gemini AI + GitHub Actions.
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-09-blue?style=flat-square)
-![Articles](https://img.shields.io/badge/Articles-28-green?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-27-blue?style=flat-square)
+![Articles](https://img.shields.io/badge/Articles-29-green?style=flat-square)
 ![Auto Updated](https://img.shields.io/badge/Auto%20Updated-Daily-orange?style=flat-square)
 
 ---
@@ -29,6 +29,7 @@
 - [Ai Benchmarks And Evaluation](articles/ai-benchmarks-and-evaluation.md)
 - [Ai Ethics And Bias](articles/ai-ethics-and-bias.md)
 - [Ai For Code Generation](articles/ai-for-code-generation.md)
+- [Ai Hallucinations And Mitigation](articles/ai-hallucinations-and-mitigation.md)
 - [Ai In Healthcare](articles/ai-in-healthcare.md)
 - [Ai Memory Systems](articles/ai-memory-systems.md)
 - [Ai Safety And Alignment](articles/ai-safety-and-alignment.md)
@@ -44,7 +45,6 @@
 - [Mixture Of Experts Moe](articles/mixture-of-experts-moe.md)
 - [Model Context Windows](articles/model-context-windows.md)
 - [Model Quantization And Pruning](articles/model-quantization-and-pruning.md)
-- [Multimodal Ai Models](articles/multimodal-ai-models.md)
 
 ---
 
@@ -77,8 +77,8 @@ See [SETUP.md](SETUP.md) for full configuration instructions.
 
 ## 📈 Statistics
 
-- **Total Articles:** 28
-- **Last Updated:** 2026-12-09
+- **Total Articles:** 29
+- **Last Updated:** 2026-12-27
 - **Auto-updates:** Daily ♻️
 
 ---

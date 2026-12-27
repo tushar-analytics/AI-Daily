@@ -388,3 +388,11 @@ graph TD
     B --> C[Application]
 ```
 
+## 2026-12-27 — Diagram: AI Benchmarks and Evaluation
+
+```mermaid
+graph TD
+    A[AI Benchmarks and Evaluation] --> B[Core Concept]
+    B --> C[Application]
+```
+

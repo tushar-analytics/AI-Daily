@@ -118,3 +118,9 @@ A) Option A  B) Option B  C) Option C  D) Option D
 A) Option A  B) Option B  C) Option C  D) Option D
 **Answer: A**
 
+## 2026-12-27 — Quiz: Federated Learning
+
+**Q1: What is Federated Learning?**
+A) Option A  B) Option B  C) Option C  D) Option D
+**Answer: A**
+

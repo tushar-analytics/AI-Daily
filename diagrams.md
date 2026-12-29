@@ -396,3 +396,11 @@ graph TD
     B --> C[Application]
 ```
 
+## 2026-12-29 — Diagram: Multimodal AI Models
+
+```mermaid
+graph TD
+    A[Multimodal AI Models] --> B[Core Concept]
+    B --> C[Application]
+```
+

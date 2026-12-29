@@ -417,3 +417,10 @@ print('Hello, Fine-tuning vs In-context Learning!')
 print('Hello, Transformer Architecture!')
 ```
 
+## 2026-12-29 — Python Examples: Model Context Windows
+
+```python
+# Example for Model Context Windows
+print('Hello, Model Context Windows!')
+```
+

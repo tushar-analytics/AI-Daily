@@ -382,3 +382,9 @@ A: Semantic Search is a key AI concept. More details coming soon.
 
 A: Reinforcement Learning from Human Feedback (RLHF) is a key AI concept. More details coming soon.
 
+## 2026-12-30 — Interview Questions: Knowledge Graphs for AI
+
+**Q: What is Knowledge Graphs for AI?**
+
+A: Knowledge Graphs for AI is a key AI concept. More details coming soon.
+

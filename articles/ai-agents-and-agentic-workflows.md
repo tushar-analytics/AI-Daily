@@ -1,6 +1,6 @@
 ---
 title: "AI Agents and Agentic Workflows"
-date: 2026-11-20
+date: 2027-01-01
 tags: [ai, learning]
 ---
 

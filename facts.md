@@ -284,3 +284,7 @@ Daily AI facts and discoveries — automatically updated.
 
 - **AI is advancing**: New breakthroughs in Vector Databases and Embeddings happen regularly.
 
+## 2027-01-01 — Facts about Model Quantization and Pruning
+
+- **AI is advancing**: New breakthroughs in Model Quantization and Pruning happen regularly.
+

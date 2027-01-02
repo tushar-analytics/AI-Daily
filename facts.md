@@ -288,3 +288,7 @@ Daily AI facts and discoveries — automatically updated.
 
 - **AI is advancing**: New breakthroughs in Model Quantization and Pruning happen regularly.
 
+## 2027-01-02 — Facts about Transformer Architecture
+
+- **AI is advancing**: New breakthroughs in Transformer Architecture happen regularly.
+
